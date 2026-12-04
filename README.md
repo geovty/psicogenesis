@@ -1,20 +1,14 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Andrés Rojas · Psicólogo clínico (F.P.V. 17.522)
 
-# Run and deploy your AI Studio app
+Web estática (Vite + React + Tailwind). Sin servidor ni base de datos: los textos viven en
+`src/config/consulta.json` y `src/config/tests.json`.
 
-This contains everything you need to run your app locally.
+```bash
+npm ci
+npm run dev       # http://127.0.0.1:3007  ·  panel de edición en #/panel (solo en local)
+npm run build     # genera dist/ (incluye _headers de seguridad para Netlify / Cloudflare Pages)
+npm run pruebas   # cálculo de los tests
+npm run lint      # comprobación de tipos
+```
 
-View your app in AI Studio: https://ai.studio/apps/dc978b5a-994c-428c-a39d-160e536367ca
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Vista previa en GitHub Pages: `main` → `/psicogenesis/`, rama `auditoria` → `/psicogenesis/propuesta/`.
