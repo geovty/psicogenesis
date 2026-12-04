@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Material local, no forma parte de la web
+copias-panel/
+no-publicar/
+graphify-out/
+.aistudio/
+AUDITORIA-V7.md

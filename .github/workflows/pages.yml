@@ -1,0 +1,68 @@
+# Publica en GitHub Pages:
+#   main      -> https://<usuario>.github.io/<repo>/            (original)
+#   auditoria -> https://<usuario>.github.io/<repo>/propuesta/  (propuesta)
+# El código no se toca: las rutas absolutas (/img, /fonts...) se ajustan al publicar.
+name: Publicar en GitHub Pages
+
+on:
+  push:
+    branches: [main, auditoria]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Construir las dos versiones
+        env:
+          REPO: ${{ github.event.repository.name }}
+          GH_REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          set -euo pipefail
+          construir () {  # $1 = rama, $2 = subcarpeta ('' = raíz)
+            local base="/$REPO/$2"
+            git clone --depth 1 --branch "$1" "$GH_REPO_URL.git" "src-$1"
+            ( cd "src-$1" && npm ci --no-audit --no-fund && npx vite build --base="$base" )
+            # Rutas absolutas escritas a mano en el código -> con el prefijo del repo
+            find "src-$1/dist" -type f \( -name '*.js' -o -name '*.html' -o -name '*.css' -o -name '*.webmanifest' \) -print0 |
+              xargs -0 perl -pi -e "s#([\"'\`(])/(img/|fonts/|icons/|assets/aistudio/|assets/mock_|favicon\.png|og\.jpg|manifest\.webmanifest|sw\.js)#\$1${base}\$2#g"
+            # Vista previa: sin caché offline (para ver siempre lo último) y fuera de Google
+            echo "self.addEventListener('install',()=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.registration.unregister().then(()=>caches.keys()).then(k=>Promise.all(k.map(c=>caches.delete(c))))));" > "src-$1/dist/sw.js"
+            perl -pi -e 's#<head>#<head>\n    <meta name="robots" content="noindex, nofollow" />#' "src-$1/dist/index.html"
+            mkdir -p "site/$2"
+            cp -R "src-$1/dist/." "site/$2"
+          }
+          construir main ''
+          if git ls-remote --exit-code --heads "$GH_REPO_URL.git" auditoria >/dev/null; then
+            construir auditoria 'propuesta/'
+          else
+            echo "Aún no hay rama auditoria"
+          fi
+          touch site/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

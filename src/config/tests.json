@@ -1,0 +1,613 @@
+{
+ "_ayuda": "Catálogo de tests autoaplicados. Cada test se puede activar o desactivar con «activo». No cambies el texto de los ítems: son versiones publicadas y validadas. Los resultados son orientativos y nunca un diagnóstico. Las respuestas no se guardan ni se envían.",
+ "avisoGeneral": "Estos cuestionarios son herramientas de orientación, no un diagnóstico. Tus respuestas no se guardan ni se envían a ningún sitio: el cálculo se hace en tu propio teléfono u ordenador.",
+ "lista": [
+  {
+   "id": "phq9",
+   "activo": true,
+   "area": "Ánimo",
+   "icono": "cloud",
+   "siglas": "PHQ-9",
+   "nombre": "Cuestionario de salud del paciente (PHQ-9)",
+   "descripcion": "Explora cómo ha estado tu estado de ánimo en las últimas dos semanas.",
+   "minutos": 3,
+   "instruccion": "Durante las últimas 2 semanas, ¿con qué frecuencia le han molestado los siguientes problemas?",
+   "tipo": "suma",
+   "escala": [
+    {
+     "valor": 0,
+     "texto": "Nunca"
+    },
+    {
+     "valor": 1,
+     "texto": "Varios días"
+    },
+    {
+     "valor": 2,
+     "texto": "Más de la mitad de los días"
+    },
+    {
+     "valor": 3,
+     "texto": "Casi todos los días"
+    }
+   ],
+   "items": [
+    "Tener poco interés o placer en hacer las cosas",
+    "Sentirse desanimado/a, deprimido/a, o sin esperanza",
+    "Con problemas en dormirse o en mantenerse dormido/a, o en dormir demasiado",
+    "Sentirse cansado/a o tener poca energía",
+    "Tener poco apetito o comer en exceso",
+    "Sentir falta de amor propio – o que sea un fracaso o que decepcionara a sí mismo/a o a su familia",
+    "Tener dificultad para concentrarse en cosas tales como leer el periódico o mirar la televisión",
+    "Se mueve o habla tan lentamente que otra gente se podría dar cuenta – o de lo contrario, está tan agitado/a o inquieto/a que se mueve mucho más de lo acostumbrado",
+    "Se le han ocurrido pensamientos de que sería mejor estar muerto/a o de que se haría daño de alguna manera"
+   ],
+   "alertaItems": [
+    8
+   ],
+   "multiplicador": 1,
+   "maximo": 27,
+   "cortes": [
+    {
+     "hasta": 4,
+     "nivel": 0,
+     "etiqueta": "Mínimo",
+     "texto": "Tus respuestas no muestran síntomas relevantes de ánimo bajo."
+    },
+    {
+     "hasta": 9,
+     "nivel": 1,
+     "etiqueta": "Leve",
+     "texto": "Hay algunos síntomas de ánimo bajo. Conviene observar cómo evolucionan."
+    },
+    {
+     "hasta": 14,
+     "nivel": 2,
+     "etiqueta": "Moderado",
+     "texto": "Los síntomas están afectando tu día a día. Una evaluación profesional puede ayudarte."
+    },
+    {
+     "hasta": 19,
+     "nivel": 3,
+     "etiqueta": "Moderadamente severo",
+     "texto": "Los síntomas son importantes. Te recomiendo consultar con un profesional pronto."
+    },
+    {
+     "hasta": 27,
+     "nivel": 4,
+     "etiqueta": "Severo",
+     "texto": "Los síntomas son intensos. Busca ayuda profesional cuanto antes."
+    }
+   ],
+   "fuente": "PHQ-9, versión en español. Kroenke, Spitzer y Williams. Copyright © Pfizer Inc. «No se requiere permiso para reproducir, traducir, presentar o distribuir» (phqscreeners.com). Corregidas erratas tipográficas del PDF original."
+  },
+  {
+   "id": "dass-ansiedad",
+   "activo": true,
+   "area": "Ansiedad",
+   "icono": "wind",
+   "siglas": "DASS-21 · Ansiedad",
+   "nombre": "Escala de ansiedad (DASS-21)",
+   "descripcion": "Mide las señales físicas y emocionales de ansiedad de la última semana.",
+   "minutos": 2,
+   "instruccion": "Por favor, lea cada una de las siguientes frases y marque el número 0, 1, 2 ó 3 que mejor indique en qué medida cada frase ha sido aplicable a usted durante los últimos 7 días. No hay respuestas correctas ni incorrectas. No emplee mucho tiempo en cada frase.",
+   "tipo": "suma",
+   "escala": [
+    {
+     "valor": 0,
+     "texto": "Nada aplicable a mí"
+    },
+    {
+     "valor": 1,
+     "texto": "Aplicable a mí en algún grado, o una pequeña parte del tiempo"
+    },
+    {
+     "valor": 2,
+     "texto": "Aplicable a mí en un grado considerable, o una buena parte del tiempo"
+    },
+    {
+     "valor": 3,
+     "texto": "Muy aplicable a mí, o aplicable la mayor parte del tiempo"
+    }
+   ],
+   "items": [
+    "He notado la boca seca",
+    "He tenido dificultades para respirar (p.ej., respiración excesivamente rápida, falta de aliento sin haber hecho esfuerzo físico)",
+    "He tenido temblores (p.ej., en las manos)",
+    "He estado preocupado/a por situaciones en las que pudiera ser presa del pánico y hacer el ridículo",
+    "He sentido que estaba al borde del pánico",
+    "He notado mi corazón sin hacer esfuerzo físico (p.ej., aumento del ritmo cardíaco, ausencia de algún latido)",
+    "Me he sentido asustado/a sin una razón de peso"
+   ],
+   "alertaItems": [],
+   "multiplicador": 2,
+   "maximo": 42,
+   "cortes": [
+    {
+     "hasta": 7,
+     "nivel": 0,
+     "etiqueta": "Normal",
+     "texto": "Tu nivel de ansiedad está dentro de lo habitual."
+    },
+    {
+     "hasta": 9,
+     "nivel": 1,
+     "etiqueta": "Leve",
+     "texto": "Hay algo de ansiedad. Puede ser útil aprender técnicas para regularla."
+    },
+    {
+     "hasta": 14,
+     "nivel": 2,
+     "etiqueta": "Moderada",
+     "texto": "La ansiedad está siendo notable. Una evaluación puede ayudarte a entender qué la mantiene."
+    },
+    {
+     "hasta": 19,
+     "nivel": 3,
+     "etiqueta": "Severa",
+     "texto": "La ansiedad es intensa. Te recomiendo consultar con un profesional."
+    },
+    {
+     "hasta": 42,
+     "nivel": 4,
+     "etiqueta": "Extremadamente severa",
+     "texto": "La ansiedad es muy intensa. Busca ayuda profesional cuanto antes."
+    }
+   ],
+   "fuente": "DASS-21, versión española de Bados, Solanas y Andrés (2005). Lovibond y Lovibond (1995). Publicado por la Universidad de Nueva Gales del Sur (psy.unsw.edu.au/dass). Se usa solo esta subescala; puntuación ×2 según el manual."
+  },
+  {
+   "id": "dass-estres",
+   "activo": true,
+   "area": "Estrés",
+   "icono": "zap",
+   "siglas": "DASS-21 · Estrés",
+   "nombre": "Escala de estrés (DASS-21)",
+   "descripcion": "Mide la tensión, la irritabilidad y la dificultad para relajarte.",
+   "minutos": 2,
+   "instruccion": "Por favor, lea cada una de las siguientes frases y marque el número 0, 1, 2 ó 3 que mejor indique en qué medida cada frase ha sido aplicable a usted durante los últimos 7 días. No hay respuestas correctas ni incorrectas. No emplee mucho tiempo en cada frase.",
+   "tipo": "suma",
+   "escala": [
+    {
+     "valor": 0,
+     "texto": "Nada aplicable a mí"
+    },
+    {
+     "valor": 1,
+     "texto": "Aplicable a mí en algún grado, o una pequeña parte del tiempo"
+    },
+    {
+     "valor": 2,
+     "texto": "Aplicable a mí en un grado considerable, o una buena parte del tiempo"
+    },
+    {
+     "valor": 3,
+     "texto": "Muy aplicable a mí, o aplicable la mayor parte del tiempo"
+    }
+   ],
+   "items": [
+    "Me ha costado mucho descargar la tensión",
+    "He tendido a reaccionar exageradamente ante las situaciones",
+    "He sentido que estaba gastando una gran cantidad de energía",
+    "Me he sentido agitado/a",
+    "Me ha resultado difícil relajarme",
+    "No he tolerado nada que me impidiera seguir con lo que estaba haciendo",
+    "He tendido a sentirme enfadado/a con facilidad"
+   ],
+   "alertaItems": [],
+   "multiplicador": 2,
+   "maximo": 42,
+   "cortes": [
+    {
+     "hasta": 14,
+     "nivel": 0,
+     "etiqueta": "Normal",
+     "texto": "Tu nivel de estrés está dentro de lo habitual."
+    },
+    {
+     "hasta": 18,
+     "nivel": 1,
+     "etiqueta": "Leve",
+     "texto": "Hay algo de estrés acumulado. Revisa tus tiempos de descanso."
+    },
+    {
+     "hasta": 25,
+     "nivel": 2,
+     "etiqueta": "Moderado",
+     "texto": "El estrés está pesando en tu día a día. Vale la pena trabajarlo."
+    },
+    {
+     "hasta": 33,
+     "nivel": 3,
+     "etiqueta": "Severo",
+     "texto": "El estrés es alto. Te recomiendo consultar con un profesional."
+    },
+    {
+     "hasta": 42,
+     "nivel": 4,
+     "etiqueta": "Extremadamente severo",
+     "texto": "El estrés es muy alto. Busca ayuda profesional cuanto antes."
+    }
+   ],
+   "fuente": "DASS-21, versión española de Bados, Solanas y Andrés (2005). Lovibond y Lovibond (1995). Publicado por la Universidad de Nueva Gales del Sur (psy.unsw.edu.au/dass). Se usa solo esta subescala; puntuación ×2 según el manual."
+  },
+  {
+   "id": "aaq2",
+   "activo": true,
+   "area": "Flexibilidad psicológica",
+   "icono": "feather",
+   "siglas": "AAQ-II",
+   "nombre": "Cuestionario de aceptación y acción (AAQ-II)",
+   "descripcion": "Explora cuánto te frenan tus pensamientos, emociones y recuerdos difíciles.",
+   "minutos": 2,
+   "instruccion": "Debajo encontrará una lista de afirmaciones. Por favor, puntúe en qué grado cada afirmación ES VERDAD PARA USTED.",
+   "tipo": "suma",
+   "escala": [
+    {
+     "valor": 1,
+     "texto": "Nunca verdad"
+    },
+    {
+     "valor": 2,
+     "texto": "Muy raramente verdad"
+    },
+    {
+     "valor": 3,
+     "texto": "Raramente es verdad"
+    },
+    {
+     "valor": 4,
+     "texto": "A veces es verdad"
+    },
+    {
+     "valor": 5,
+     "texto": "Con frecuencia es verdad"
+    },
+    {
+     "valor": 6,
+     "texto": "Casi siempre es verdad"
+    },
+    {
+     "valor": 7,
+     "texto": "Siempre es verdad"
+    }
+   ],
+   "items": [
+    "Mis experiencias y recuerdos dolorosos hacen que me sea difícil vivir la vida que querría",
+    "Tengo miedo de mis sentimientos",
+    "Me preocupa no ser capaz de controlar mis preocupaciones y sentimientos",
+    "Mis recuerdos dolorosos me impiden llevar una vida plena",
+    "Mis emociones interfieren en cómo me gustaría que fuera mi vida",
+    "Parece que la mayoría de la gente lleva su vida mejor que yo",
+    "Mis preocupaciones interfieren en el camino de lo que quiero conseguir"
+   ],
+   "alertaItems": [],
+   "multiplicador": 1,
+   "maximo": 49,
+   "cortes": [
+    {
+     "hasta": 23,
+     "nivel": 0,
+     "etiqueta": "Flexible",
+     "texto": "Tus pensamientos y emociones difíciles no te están frenando de forma importante."
+    },
+    {
+     "hasta": 28,
+     "nivel": 2,
+     "etiqueta": "Zona límite",
+     "texto": "A veces tus emociones o recuerdos te apartan de lo que quieres hacer. Es algo que se puede entrenar."
+    },
+    {
+     "hasta": 49,
+     "nivel": 3,
+     "etiqueta": "Inflexibilidad elevada",
+     "texto": "Luchar con tus pensamientos y emociones te está costando mucho. La terapia de aceptación y compromiso (ACT) trabaja justo esto."
+    }
+   ],
+   "fuente": "AAQ-II, versión española de Ruiz, Langer, Luciano, Cangas y Beltrán (2013), Psicothema 25(1), 123-129. Bond et al. (2011). Puntos de corte orientativos (24-28) propuestos por Bond et al."
+  },
+  {
+   "id": "vlq",
+   "activo": true,
+   "area": "Valores y sentido",
+   "icono": "compass",
+   "siglas": "VLQ",
+   "nombre": "Cuestionario de valores vitales (VLQ)",
+   "descripcion": "Compara lo que es importante para ti con cómo estás viviendo.",
+   "minutos": 4,
+   "instruccion": "A continuación se presentan varias áreas de la vida que son importantes para algunas personas. Primero marca la importancia de cada área (1 = nada importante, 10 = muy importante). Después, marca cuánto han sido consistentes tus acciones con esos valores durante la semana pasada (1 = completamente inconsistentes, 10 = totalmente consistentes). Ten en cuenta que no todas las áreas son importantes para todo el mundo: lo fundamental es la importancia que tiene para ti.",
+   "tipo": "vlq",
+   "escala": [],
+   "items": [
+    "Familia (diferente de esposo/a o hijos/as)",
+    "Esposo/a, parejas, relaciones íntimas",
+    "Cuidado de los hijos/as",
+    "Amigos/vida social",
+    "Trabajo",
+    "Educación/formación",
+    "Ocio/diversión",
+    "Espiritualidad",
+    "Ciudadanía/vida comunitaria",
+    "Cuidado físico (dieta, ejercicio, descanso)"
+   ],
+   "alertaItems": [],
+   "multiplicador": 1,
+   "maximo": 100,
+   "cortes": [
+    {
+     "hasta": 40,
+     "nivel": 3,
+     "etiqueta": "Lejos de tus valores",
+     "texto": "Hay bastante distancia entre lo que te importa y cómo estás viviendo. Puede haber barreras que conviene trabajar."
+    },
+    {
+     "hasta": 70,
+     "nivel": 2,
+     "etiqueta": "En camino",
+     "texto": "Vives en parte según lo que te importa, con algunas áreas pendientes."
+    },
+    {
+     "hasta": 100,
+     "nivel": 0,
+     "etiqueta": "Cerca de tus valores",
+     "texto": "Estás actuando en la dirección de lo que te importa."
+    }
+   ],
+   "fuente": "VLQ (Wilson, Sandoz, Kitchens y Roberts, 2010). Versión española de Macías, Ruiz-García y Valero-Aguayo (2023), Behavioral Psychology 31(2), 247-267. Instrucciones adaptadas del voseo al tuteo. Puntuación compuesta: media de importancia × consistencia."
+  },
+  {
+   "id": "pcl5",
+   "activo": true,
+   "area": "Experiencias traumáticas",
+   "icono": "shield",
+   "siglas": "PCL-5",
+   "nombre": "Lista de chequeo de TEPT (PCL-5)",
+   "descripcion": "Explora el impacto que una experiencia muy estresante sigue teniendo en ti.",
+   "minutos": 5,
+   "instruccion": "A continuación, hay una lista de problemas que a veces tienen las personas en respuesta a una experiencia muy estresante. Teniendo en mente su peor evento, por favor lea cada problema cuidadosamente y luego seleccione uno de los números para indicar cuánto le ha molestado ese problema durante el último mes. Durante el último mes, ¿cuánta molestia ha sentido por:",
+   "tipo": "suma",
+   "escala": [
+    {
+     "valor": 0,
+     "texto": "Nada en absoluto"
+    },
+    {
+     "valor": 1,
+     "texto": "Un poco"
+    },
+    {
+     "valor": 2,
+     "texto": "Moderadamente"
+    },
+    {
+     "valor": 3,
+     "texto": "Bastante"
+    },
+    {
+     "valor": 4,
+     "texto": "Extremadamente"
+    }
+   ],
+   "items": [
+    "Recuerdos repetidos, perturbadores e indeseados sobre la experiencia estresante?",
+    "Sueños repetidos y perturbadores sobre la experiencia estresante?",
+    "Sentir o actuar repentinamente como si la experiencia estresante estuviera sucediendo nuevamente (como si realmente estuviera allí reviviéndola)?",
+    "Sentirse muy angustiado(a) cuando algo le hizo recordar la experiencia estresante?",
+    "Tener reacciones físicas intensas cuando algo le hizo recordar la experiencia estresante (por ejemplo, palpitaciones, dificultad para respirar, sudoración)?",
+    "Evitar recuerdos, pensamientos o sentimientos relacionados con la experiencia estresante?",
+    "Evitar recordatorios externos de la experiencia estresante (por ejemplo, personas, lugares, conversaciones, actividades, objetos o situaciones)?",
+    "Dificultad para recordar partes importantes de la experiencia estresante?",
+    "Tener creencias negativas muy fuertes acerca de sí mismo(a), otras personas o el mundo (por ejemplo, pensamientos como: soy malo(a), hay algo seriamente mal en mí, no se puede confiar en nadie, el mundo es completamente peligroso)?",
+    "Culparse a sí mismo(a) o a otros por la experiencia estresante, o por lo que sucedió después de ésta?",
+    "Tener sentimientos negativos intensos, como miedo, terror, ira, culpa o vergüenza?",
+    "Pérdida de interés en actividades que antes disfrutaba?",
+    "Sentirse distante o desconectado(a) de otras personas?",
+    "Dificultad para sentir emociones positivas (por ejemplo, no poder sentir felicidad o sentimientos de amor por las personas cercanas a usted)?",
+    "Comportamiento irritable, explosiones de rabia o actuar agresivamente?",
+    "Tomar demasiados riesgos o hacer cosas que podrían causarle daño?",
+    "Estar «súper alerta», o vigilante, o en guardia?",
+    "Sentirse muy nervioso(a) o sobresaltarse fácilmente?",
+    "Tener dificultad para concentrarse?",
+    "Tener dificultad para dormirse o mantenerse dormido(a)?"
+   ],
+   "alertaItems": [
+    15
+   ],
+   "multiplicador": 1,
+   "maximo": 80,
+   "cortes": [
+    {
+     "hasta": 32,
+     "nivel": 1,
+     "etiqueta": "Por debajo del punto de corte",
+     "texto": "Tus respuestas están por debajo del punto que suele indicar estrés postraumático. Si algo te sigue afectando, igualmente puedes hablarlo."
+    },
+    {
+     "hasta": 80,
+     "nivel": 3,
+     "etiqueta": "Por encima del punto de corte",
+     "texto": "Tus respuestas sugieren que esa experiencia sigue afectándote mucho. Te recomiendo una evaluación profesional: existen tratamientos eficaces."
+    }
+   ],
+   "aviso": "Este cuestionario puede remover recuerdos difíciles. Puedes pararlo cuando quieras.",
+   "fuente": "PCL-5 (Weathers et al., 2013), traducción al español editada y confirmada por el National Center for PTSD (VA, EE. UU.), versión del 29/08/2023. Dominio público. La traducción no ha sido validada en investigación publicada. Punto de corte orientativo: 31-33."
+  },
+  {
+   "id": "tipi",
+   "activo": true,
+   "area": "Personalidad",
+   "icono": "user",
+   "siglas": "TIPI",
+   "nombre": "Inventario de personalidad de diez ítems (TIPI)",
+   "descripcion": "Un retrato rápido de tu personalidad en cinco grandes rasgos.",
+   "minutos": 2,
+   "instruccion": "Aquí encuentra una serie de rasgos de personalidad que pueden o no referirse a usted. Indique en qué medida está de acuerdo o en desacuerdo con cada par de expresiones, aunque una pueda corresponder en más grado que otra. Me veo a mí mismo/a como a una persona:",
+   "tipo": "tipi",
+   "escala": [
+    {
+     "valor": 1,
+     "texto": "Totalmente en desacuerdo"
+    },
+    {
+     "valor": 2,
+     "texto": "Bastante en desacuerdo"
+    },
+    {
+     "valor": 3,
+     "texto": "Algo en desacuerdo"
+    },
+    {
+     "valor": 4,
+     "texto": "Ni de acuerdo ni en desacuerdo"
+    },
+    {
+     "valor": 5,
+     "texto": "Algo de acuerdo"
+    },
+    {
+     "valor": 6,
+     "texto": "Bastante de acuerdo"
+    },
+    {
+     "valor": 7,
+     "texto": "Totalmente de acuerdo"
+    }
+   ],
+   "items": [
+    "Extravertida, entusiasta.",
+    "Colérica, discutidora.",
+    "Fiable, auto-disciplinada.",
+    "Ansiosa, fácilmente alterable.",
+    "Abierta a nuevas experiencias, polifacética.",
+    "Reservada, callada.",
+    "Comprensiva, amable.",
+    "Desorganizada, descuidada.",
+    "Serena, emocionalmente estable.",
+    "Tradicional, poco imaginativa."
+   ],
+   "rasgos": [
+    {
+     "nombre": "Extraversión",
+     "items": [
+      0,
+      5
+     ],
+     "invertidos": [
+      5
+     ]
+    },
+    {
+     "nombre": "Amabilidad",
+     "items": [
+      1,
+      6
+     ],
+     "invertidos": [
+      1
+     ]
+    },
+    {
+     "nombre": "Responsabilidad",
+     "items": [
+      2,
+      7
+     ],
+     "invertidos": [
+      7
+     ]
+    },
+    {
+     "nombre": "Estabilidad emocional",
+     "items": [
+      3,
+      8
+     ],
+     "invertidos": [
+      3
+     ]
+    },
+    {
+     "nombre": "Apertura a la experiencia",
+     "items": [
+      4,
+      9
+     ],
+     "invertidos": [
+      9
+     ]
+    }
+   ],
+   "alertaItems": [],
+   "multiplicador": 1,
+   "maximo": 7,
+   "cortes": [],
+   "fuente": "TIPI (Gosling, Rentfrow y Swann, 2003), versión española TIPI-SPA v2 de Renau, Oberst, Gosling, Rusiñol y Chamarro (2013), Aloma 31(2), 85-97. Uso libre. Anclajes de respuesta traducidos de la escala original de 7 puntos."
+  },
+  {
+   "id": "asrs",
+   "activo": true,
+   "area": "Atención (TDAH)",
+   "icono": "target",
+   "siglas": "ASRS v1.1",
+   "nombre": "Cribado de TDAH en adultos (ASRS v1.1 de la OMS)",
+   "descripcion": "Explora señales de falta de atención e hiperactividad en adultos durante los últimos 6 meses.",
+   "minutos": 2,
+   "instruccion": "Marque la casilla que mejor describe la manera en que se ha sentido y comportado en los últimos 6 meses.",
+   "tipo": "suma",
+   "escala": [
+    {
+     "valor": 0,
+     "texto": "Nunca"
+    },
+    {
+     "valor": 1,
+     "texto": "Rara vez"
+    },
+    {
+     "valor": 2,
+     "texto": "A veces"
+    },
+    {
+     "valor": 3,
+     "texto": "A menudo"
+    },
+    {
+     "valor": 4,
+     "texto": "Muy a menudo"
+    }
+   ],
+   "items": [
+    "¿Con qué frecuencia tiene usted dificultad para acabar los detalles finales de un proyecto, una vez que ha terminado con las partes difíciles?",
+    "¿Con qué frecuencia tiene usted dificultad para ordenar las cosas cuando está realizando una tarea que requiere organización?",
+    "¿Con qué frecuencia tiene usted problemas para recordar citas u obligaciones?",
+    "Cuando tiene que realizar una tarea que requiere pensar mucho, ¿con qué frecuencia evita o retrasa empezarla?",
+    "¿Con qué frecuencia mueve continuamente o retuerce las manos o los pies cuando tiene que permanecer sentado por mucho tiempo?",
+    "¿Con qué frecuencia se siente demasiado activo e impulsado a hacer cosas, como si lo empujase un motor?"
+   ],
+   "alertaItems": [],
+   "multiplicador": 1,
+   "maximo": 24,
+   "cortes": [
+    {
+     "hasta": 11,
+     "nivel": 0,
+     "etiqueta": "Pocos indicios",
+     "texto": "Tus respuestas no muestran el patrón típico del TDAH en adultos."
+    },
+    {
+     "hasta": 13,
+     "nivel": 2,
+     "etiqueta": "Algunos indicios",
+     "texto": "Hay algunas señales de falta de atención o inquietud. Puede valer la pena revisarlas con calma en una evaluación."
+    },
+    {
+     "hasta": 24,
+     "nivel": 3,
+     "etiqueta": "Indicios compatibles con TDAH",
+     "texto": "Tus respuestas coinciden con las de adultos con TDAH. Esto no es un diagnóstico: conviene una evaluación clínica que revise también tu historia desde la infancia y cómo te afecta en el día a día."
+    }
+   ],
+   "fuente": "ASRS v1.1 (Adult ADHD Self-Report Scale), cuestionario de cribado de 6 ítems de la Organización Mundial de la Salud (Kessler y cols., 2005). Texto de la versión española validada por Ramos-Quiroga y cols., Revista de Neurología, 2009 (sensibilidad 96,7 % y especificidad 91,1 % con punto de corte 12 de 24). Es un cribado, no un diagnóstico."
+  }
+ ]
+}

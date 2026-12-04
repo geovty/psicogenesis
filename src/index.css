@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+/* Fuentes alojadas en la propia web (OFL): no se avisa a Google de cada visita. */
+@font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/jakarta-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/jakarta-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Roboto'; font-style: normal; font-weight: 700 900; font-display: swap; src: url('/fonts/roboto-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Roboto'; font-style: normal; font-weight: 700 900; font-display: swap; src: url('/fonts/roboto-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@layer base {
+  :root {
+    --color-bg: #FFFFFF;
+    --color-slate-blue: #91A7BB;
+    --color-primary-blue: #4D76B4;
+    --color-light-blue: #6BD4FF;
+    --color-azure-blue: #4D94FF;
+    --color-accent-yellow: #FFE571;
+    --color-text-dark: #2A2A2A;
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #2A2A2A;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Roboto', 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+/* Custom utility colors */
+.bg-ar-primary { background-color: #4D76B4; }
+.text-ar-primary { color: #4D76B4; }
+.border-ar-primary { border-color: #4D76B4; }
+
+.bg-ar-slate { background-color: #91A7BB; }
+.text-ar-slate { color: #91A7BB; }
+.border-ar-slate { border-color: #91A7BB; }
+
+.bg-ar-yellow { background-color: #FFE571; }
+.text-ar-yellow { color: #8F7600; }
+.border-ar-yellow { border-color: #FFE571; }
+
+.bg-ar-cyan { background-color: #6BD4FF; }
+.text-ar-cyan { color: #0088CC; }
+.border-ar-cyan { border-color: #6BD4FF; }
+
+.bg-ar-azure { background-color: #4D94FF; }
+.text-ar-azure { color: #4D94FF; }
+
+.font-heading {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+}
+
+.font-body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Smooth organic curves matching identity manual */
+.ar-card {
+  background: #ffffff;
+  border-radius: 1.25rem;
+  border: 1px solid rgba(145, 167, 187, 0.25);
+  box-shadow: 0 4px 20px -2px rgba(77, 118, 180, 0.08);
+  transition: all 0.2s ease-in-out;
+}
+
+.ar-card:hover {
+  border-color: rgba(77, 118, 180, 0.4);
+  box-shadow: 0 10px 25px -4px rgba(77, 118, 180, 0.12);
+}
+
+/* V6 · fase 1: navegación por anclas y accesibilidad */
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+a, button, summary { touch-action: manipulation; }
+summary { cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+
+/* ───────── V7 · Animaciones (siempre activas; se suavizan si el sistema pide reducir movimiento) ───────── */
+@keyframes ar-entrar {
+  from { opacity: var(--ar-o, 0); transform: translate(var(--ar-x, 0), var(--ar-y, 0)) scale(var(--ar-s, 1)); }
+  to { opacity: 1; transform: none; }
+}
+.animate-in { animation: ar-entrar var(--ar-d, 300ms) cubic-bezier(.2,.7,.2,1) both; }
+.fade-in { --ar-o: 0; }
+.zoom-in-95 { --ar-s: .95; }
+.slide-in-from-bottom-2 { --ar-y: .5rem; }
+.slide-in-from-bottom-4 { --ar-y: 1rem; }
+.slide-in-from-top-2 { --ar-y: -.5rem; }
+.slide-in-from-right-4 { --ar-x: 1rem; }
+.animate-in.duration-200 { --ar-d: 200ms; }
+.animate-in.duration-300 { --ar-d: 300ms; }
+.animate-in.duration-500 { --ar-d: 500ms; }
+.fill-mode-both { animation-fill-mode: both; }
+
+.revelar { opacity: 0; transform: translateY(28px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+.revelar-visible { opacity: 1; transform: none; }
+
+@keyframes ar-flotar { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+.ar-flotar { animation: ar-flotar 6s ease-in-out infinite; }
+@keyframes ar-girar { to { transform: rotate(360deg); } }
+.ar-girar-lento { animation: ar-girar 40s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-in, .ar-flotar, .ar-girar-lento { animation-duration: 1ms !important; animation-iteration-count: 1 !important; }
+  .revelar { transition-duration: 1ms; transform: none; }
+}
+@keyframes ar-subrayar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.subrayado-dibujar { transform-origin: left; animation: ar-subrayar .9s .6s cubic-bezier(.2,.7,.2,1) both; }
+@media (prefers-reduced-motion: reduce) { .subrayado-dibujar { animation-duration: 1ms; animation-delay: 0s; } }

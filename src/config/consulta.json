@@ -1,0 +1,450 @@
+{
+ "_ayuda": "Todo el texto de la web sale de aquí. Se edita desde el panel de control (#panel). Los campos «porConfirmar» deben revisarse antes de publicar.",
+ "marca": {
+  "_ayuda": "Nombre y subtítulo que aparecen en el logo (arriba a la izquierda y en el pie).",
+  "titulo": "PSICOGENESIS",
+  "subtitulo": "Proyecto por Andres Rojas F.P.V. 17.522"
+ },
+ "profesional": {
+  "nombre": "Andrés Rojas",
+  "titulo": "Psicólogo clínico",
+  "fpv": "F.P.V. 17.522",
+  "foto": "/img/andres-perfil.jpg",
+  "fotoAlt": "Andrés Rojas, psicólogo clínico",
+  "modalidad": "Terapia online para personas de habla hispana, desde Venezuela."
+ },
+ "contacto": {
+  "whatsappNumero": "584162464877",
+  "whatsappVisible": "+58 416 246 4877",
+  "mensajeInicial": "Hola Andrés, vengo desde tu web y quisiera información sobre la terapia.",
+  "horario": "Respondo de lunes a viernes, de 9:00 a 18:00 (hora de Venezuela).",
+  "horarioPorConfirmar": true,
+  "avisoPrivacidad": "Por WhatsApp solo coordinamos la primera cita. No hace falta que cuentes detalles personales por aquí.",
+  "preferencias": {
+   "titulo": "Antes de abrir WhatsApp",
+   "subtitulo": "Así puedo responderte más rápido. Es opcional.",
+   "horarioPregunta": "¿Qué horario prefieres?",
+   "horarios": [
+    "Mañana",
+    "Tarde",
+    "Me da igual"
+   ],
+   "modalidadPregunta": "¿Cómo prefieres la consulta?",
+   "modalidades": [
+    "Online",
+    "Me da igual"
+   ],
+   "boton": "Abrir WhatsApp"
+  },
+  "tiempoRespuesta": "Te respondo en menos de 24 horas laborables.",
+  "tiempoRespuestaPorConfirmar": true,
+  "correo": "",
+  "_ayudaCorreo": "Si escribes un correo aquí, aparece como alternativa a WhatsApp. Déjalo vacío para no mostrarlo."
+ },
+ "portada": {
+  "texto": "Te ayudo a entender qué mantiene lo que te pasa y a cambiarlo con técnicas que han demostrado funcionar: análisis de la conducta, ACT, DBT y activación conductual.",
+  "botonPrincipal": "Escribir por WhatsApp",
+  "botonSecundario": "Ver tarifas",
+  "pildora": "Psicología clínica basada en evidencia",
+  "pildoraDestacada": "Análisis de la Conducta",
+  "titularInicio": "Terapia psicológica basada en evidencia,",
+  "titularDestacado": "sin rodeos.",
+  "ventajas": [
+   "Análisis funcional individual",
+   "Técnicas con evidencia",
+   "Consulta online"
+  ],
+  "datos": [
+   {
+    "valor": "FPV",
+    "texto": "Colegiado"
+   },
+   {
+    "valor": "4 años",
+    "texto": "Experiencia"
+   },
+   {
+    "valor": "Online",
+    "texto": "Hispanohablantes"
+   }
+  ]
+ },
+ "motivos": {
+  "titulo": "¿En qué puedo ayudarte?",
+  "lista": [
+   "Ansiedad, preocupación constante o ataques de pánico",
+   "Ánimo bajo, desmotivación o tristeza que no se va",
+   "Pensamientos o rituales que no puedes parar (TOC)",
+   "Miedos y fobias que te limitan",
+   "Dificultad para manejar emociones intensas",
+   "Problemas en tus relaciones y autoestima"
+  ],
+  "nota": "Si tu motivo no aparece, escríbeme y te digo con sinceridad si puedo ayudarte o a quién acudir.",
+  "pildora": "Motivos de consulta",
+  "enlace": "Consultar por WhatsApp"
+ },
+ "metodo": {
+  "titulo": "Cómo trabajamos",
+  "pasos": [
+   {
+    "titulo": "Evaluación",
+    "texto": "En la primera sesión entendemos qué te pasa, cuándo aparece y qué lo mantiene."
+   },
+   {
+    "titulo": "Plan a tu medida",
+    "texto": "Acordamos objetivos concretos y las técnicas con mejor evidencia para tu caso."
+   },
+   {
+    "titulo": "Seguimiento",
+    "texto": "Medimos tus avances sesión a sesión y ajustamos el plan cuando hace falta."
+   }
+  ],
+  "pildora": "Ruta terapéutica",
+  "subtitulo": "Un recorrido con metas claras desde la primera sesión.",
+  "boton": "Solicitar evaluación inicial"
+ },
+ "tarifas": {
+  "titulo": "Servicios y tarifas",
+  "porConfirmar": true,
+  "moneda": "USD",
+  "lista": [
+   {
+    "nombre": "Primera consulta",
+    "detalle": "Evaluación inicial, 60 min",
+    "precio": 25
+   },
+   {
+    "nombre": "Sesión individual",
+    "detalle": "Terapia online, 50 min",
+    "precio": 25
+   },
+   {
+    "nombre": "Plan de 4 sesiones",
+    "detalle": "Un mes de acompañamiento",
+    "precio": 46
+   }
+  ],
+  "pildora": "Tarifas claras, sin letra pequeña",
+  "etiquetaBloque": "Consulta individual",
+  "tituloBloque": "Servicios disponibles",
+  "avisoPorConfirmar": "Precios orientativos: se confirman por WhatsApp",
+  "etiquetaPrincipal": "Primer paso",
+  "textoPrincipal": "Entendemos qué te pasa, cuándo aparece y qué lo mantiene, y acordamos objetivos concretos.",
+  "ventajasPrincipal": [
+   "Por videollamada",
+   "Confidencial"
+  ],
+  "boton": "Consultar disponibilidad",
+  "avisos": [
+   {
+    "titulo": "Cómo pagar",
+    "texto": "Pago Móvil o Binance (USDT). Te envío los datos por WhatsApp al confirmar la cita."
+   },
+   {
+    "titulo": "Confidencialidad",
+    "texto": "Por WhatsApp solo coordinamos la primera cita. No hace falta que cuentes detalles personales por aquí."
+   },
+   {
+    "titulo": "Sin cargos ocultos",
+    "texto": "Cada sesión incluye las tareas entre sesiones y el seguimiento de tus avances."
+   }
+  ],
+  "metodosPagoPorConfirmar": true,
+  "cancelacion": {
+   "titulo": "Cambios y cancelaciones",
+   "texto": "Puedes cambiar o cancelar tu cita sin coste avisando con 24 horas de antelación."
+  }
+ },
+ "sobreMi": {
+  "titulo": "Sobre mí",
+  "parrafos": [
+   "Soy licenciado en Psicología (UBA) y en Administración de Recursos Humanos (UNESR), con registro en la Federación de Psicólogos de Venezuela (F.P.V. 17.522).",
+   "Durante cuatro años trabajé en la Fundación Niños y Niñas de Guárico. Mi enfoque es el análisis de la conducta y las terapias contextuales: menos etiquetas y más entender qué te funciona."
+  ],
+  "porConfirmar": true,
+  "etiquetas": [
+   "Análisis de la conducta",
+   "ACT",
+   "DBT",
+   "Activación conductual"
+  ]
+ },
+ "preguntas": [
+  {
+   "p": "¿Cómo son las sesiones online?",
+   "r": "Por videollamada, desde donde te sientas cómodo y con privacidad. Te envío el enlace antes de cada cita."
+  },
+  {
+   "p": "¿Cuánto dura cada sesión?",
+   "r": "Entre 50 y 60 minutos. La primera es de evaluación."
+  },
+  {
+   "p": "¿Lo que cuento es confidencial?",
+   "r": "Sí. Lo que hablamos está protegido por el secreto profesional y el Código de Ética del Psicólogo."
+  },
+  {
+   "p": "¿Atiendes urgencias?",
+   "r": "No. Es una consulta con cita previa. Si estás en peligro, llama al 911 o a una de las líneas de ayuda de esta página."
+  },
+  {
+   "p": "¿Puedo instalar la web como app en el teléfono?",
+   "r": "Sí. En Android pulsa «Instalar app». En iPhone, abre la web en Safari, toca Compartir y luego «Añadir a pantalla de inicio»."
+  }
+ ],
+ "limites": {
+  "activo": true,
+  "pildora": "Con honestidad",
+  "titulo": "Cuándo la terapia online no es lo indicado",
+  "texto": "Si al escribirme veo que lo que necesitas no es esta consulta, te lo diré con claridad y te orientaré hacia dónde acudir.",
+  "lista": [
+   "Riesgo inmediato de hacerte daño o de hacer daño a otra persona.",
+   "Síntomas psicóticos activos (oír voces, ideas de persecución) sin seguimiento psiquiátrico.",
+   "Consumo de alcohol u otras sustancias que necesite desintoxicación médica.",
+   "Menores de edad sin la autorización de su madre, padre o representante."
+  ],
+  "cierre": "En esos casos lo más seguro es la atención presencial, psiquiátrica o de urgencias. Puedo ayudarte a buscarla."
+ },
+ "crisis": {
+  "titulo": "¿Necesitas ayuda urgente?",
+  "texto": "Si estás en peligro o piensas en hacerte daño, no esperes a una cita: llama ahora a una de estas líneas. Son gratuitas.",
+  "aviso": "¿Estás en peligro o piensas en hacerte daño?",
+  "boton": "Ver líneas de ayuda",
+  "verificado": "Números comprobados el 02/12/2026 en findahelpline.com. Revísalos cada mes.",
+  "lineas": [
+   {
+    "nombre": "Emergencias (Venezuela)",
+    "telefono": "911",
+    "horario": "24 horas"
+   },
+   {
+    "nombre": "LAPSI, Federación de Psicólogos de Venezuela",
+    "telefono": "+58 424 290 7338",
+    "horario": "Viernes a domingo, 8:00–20:00"
+   },
+   {
+    "nombre": "Teléfono de la Esperanza (Venezuela)",
+    "telefono": "0241 843 3308",
+    "horario": "Consultar horario"
+   }
+  ],
+  "otrosPaises": "https://findahelpline.com/es-419",
+  "otrosPaisesTexto": "¿Estás en otro país? Busca tu línea de ayuda"
+ },
+ "pie": {
+  "aviso": "Esta es una consulta psicológica con cita previa y no sustituye la atención médica o psiquiátrica de urgencia.",
+  "privacidad": "Esta web no usa cookies, formularios ni servicios de rastreo. Tu número y tus mensajes solo los ven tú y Andrés en WhatsApp.",
+  "privacidadTitulo": "Tu privacidad",
+  "seccionesTitulo": "Secciones",
+  "contactoTitulo": "Contacto",
+  "ubicacion": "Venezuela · Consulta online",
+  "avisoTitulo": "Aviso de urgencias",
+  "valores": [
+   "Paz",
+   "Esperanza",
+   "Amor"
+  ],
+  "enlacePrivacidad": "Privacidad y consentimiento",
+  "enlaceAyuda": "Ayuda urgente"
+ },
+ "navegacion": [
+  {
+   "id": "inicio",
+   "texto": "Inicio"
+  },
+  {
+   "id": "ayuda",
+   "texto": "Cómo ayudo"
+  },
+  {
+   "id": "tests",
+   "texto": "Tests"
+  },
+  {
+   "id": "tarifas",
+   "texto": "Tarifas"
+  },
+  {
+   "id": "sobre-mi",
+   "texto": "Sobre mí"
+  },
+  {
+   "id": "preguntas",
+   "texto": "Preguntas"
+  }
+ ],
+ "botones": {
+  "agendar": "Agendar cita",
+  "agendarCorto": "Agendar",
+  "contactame": "Contáctame",
+  "whatsapp": "Escríbeme por WhatsApp",
+  "instalar": "Instalar app"
+ },
+ "primeraConsulta": {
+  "pildora": "Tu primera consulta",
+  "titulo": "Qué esperar de la primera sesión",
+  "pasos": [
+   {
+    "titulo": "Antes",
+    "texto": "Te escribo por WhatsApp para confirmar día y hora, y te envío el enlace de la videollamada y el consentimiento informado."
+   },
+   {
+    "titulo": "Durante (60 min)",
+    "texto": "Hablamos de lo que te trae, cuándo aparece y qué lo mantiene. No hace falta que prepares nada: solo un lugar tranquilo y privado."
+   },
+   {
+    "titulo": "Después",
+    "texto": "Recibes una propuesta de objetivos y del número aproximado de sesiones. Tú decides si seguimos."
+   }
+  ],
+  "nota": "Ten a mano auriculares y una buena conexión. Si algo te impide asistir, avísame con 24 horas."
+ },
+ "tests": {
+  "pildora": "Autoevaluación",
+  "titulo": "Tests psicológicos gratuitos",
+  "subtitulo": "Cuestionarios validados que puedes responder tú solo en pocos minutos. Son una orientación, no un diagnóstico.",
+  "boton": "Hacer el test",
+  "resultadoBoton": "Contáctame",
+  "incluirResultado": "Incluir mi resultado en el mensaje",
+  "preguntasFuncionales": {
+   "titulo": "Tres preguntas para entender tu resultado",
+   "ayuda": "Un número no explica por qué pasa algo. Estas preguntas sí: si las respondes, las incluyo en tu mensaje.",
+   "lista": [
+    "¿En qué situaciones aparece más?",
+    "¿Qué sueles hacer cuando aparece?",
+    "¿Qué pasa después: se alivia, empeora, evitas algo?"
+   ]
+  },
+  "consentimiento": "Al empezar aceptas que es un cuestionario de orientación. Tus respuestas no salen de tu dispositivo.",
+  "notaAnalisisFuncional": "Ningún cuestionario sustituye al análisis funcional: en sesión vemos qué mantiene lo que te pasa y qué cambiar.",
+  "verInstruccion": "Ver instrucción"
+ },
+ "registro": {
+  "activo": true,
+  "pildora": "Antes de la primera sesión",
+  "titulo": "Registro ABC: qué pasa antes y después",
+  "subtitulo": "Anota durante unos días los momentos en que aparece lo que te preocupa. Es la base del análisis funcional y hace que la primera sesión rinda mucho más.",
+  "boton": "Abrir mi registro",
+  "campos": {
+   "situacion": "¿Dónde estabas, con quién y qué pasó justo antes? (A)",
+   "conducta": "¿Qué hiciste, pensaste o sentiste? (B)",
+   "consecuencia": "¿Qué pasó después? ¿Cómo te sentiste? (C)",
+   "intensidad": "Malestar del 0 al 10"
+  },
+  "guardar": "Añadir al registro",
+  "vacio": "Aún no hay anotaciones. Empieza por la última vez que pasó.",
+  "enviar": "Enviar resumen por WhatsApp",
+  "borrar": "Borrar todo el registro",
+  "privacidad": "Tus anotaciones se guardan solo en este teléfono u ordenador (no en internet) hasta que las borres. Nadie más puede verlas.",
+  "confirmarBorrar": "¿Borrar todas las anotaciones? No se pueden recuperar."
+ },
+ "testimonios": {
+  "activo": true,
+  "pildora": "Experiencias",
+  "titulo": "Lo que dicen quienes ya empezaron",
+  "aviso": "Testimonios reales, anónimos y publicados con consentimiento por escrito.",
+  "lista": [],
+  "enlaceResenas": "",
+  "textoResenas": "Ver reseñas en Google",
+  "_ayudaResenas": "Pega aquí el enlace de tus reseñas de Google (Perfil de Empresa). Si está vacío, no se muestra."
+ },
+ "preguntasTitulo": {
+  "pildora": "Preguntas frecuentes",
+  "titulo": "Lo que suelen preguntarme"
+ },
+ "cierre": {
+  "titulo": "¿Damos el primer paso?"
+ },
+ "privacidad": {
+  "titulo": "Privacidad y consentimiento informado",
+  "actualizado": "02/12/2026",
+  "porConfirmar": true,
+  "secciones": [
+   {
+    "titulo": "Quién es el responsable",
+    "texto": "Andrés Rojas, psicólogo clínico inscrito en la Federación de Psicólogos de Venezuela (F.P.V. 17.522). Contacto: WhatsApp +58 416 246 4877."
+   },
+   {
+    "titulo": "Qué datos recoge esta web",
+    "texto": "Ninguno. Esta web no usa cookies, formularios, cuentas ni servicios de rastreo. Los tests se calculan en tu propio dispositivo y sus respuestas no se guardan ni se envían. El registro ABC, si lo usas, se guarda solo en tu dispositivo (almacenamiento local del navegador) hasta que pulses «Borrar todo el registro»."
+   },
+   {
+    "titulo": "WhatsApp",
+    "texto": "Si decides escribir, tu número y tus mensajes los gestiona WhatsApp (Meta). Por WhatsApp solo coordinamos citas; no compartas allí información clínica detallada."
+   },
+   {
+    "titulo": "Historia clínica",
+    "texto": "La información de las sesiones se guarda cifrada, identificada con un código y no con tu nombre, en un equipo protegido. Nunca se comparte sin tu autorización escrita, salvo las excepciones que marca la ley (riesgo grave para ti o para otras personas)."
+   },
+   {
+    "titulo": "Consentimiento informado",
+    "texto": "Antes de la primera sesión recibirás el consentimiento informado: objetivos, duración, confidencialidad y sus límites, honorarios y tu derecho a terminar la terapia cuando quieras. La terapia empieza solo cuando lo aceptas."
+   },
+   {
+    "titulo": "Tus derechos",
+    "texto": "Puedes pedir en cualquier momento una copia de tus datos, corregirlos o solicitar su eliminación cuando ya no exista obligación legal de conservarlos."
+   },
+   {
+    "titulo": "Urgencias",
+    "texto": "Esta consulta no atiende urgencias. Si estás en peligro, llama al 911 o a las líneas de ayuda que aparecen en la franja roja de la web."
+   }
+  ]
+ },
+ "compartir": {
+  "_ayuda": "Diseños para redes y para la vista previa del enlace. Se generan en el panel (pestaña Diseños) y se descargan como PNG.",
+  "titulo": "Terapia psicológica basada en evidencia,",
+  "destacado": "con humanidad.",
+  "subtitulo": "Andrés Rojas · Psicólogo clínico · F.P.V. 17.522",
+  "llamada": "Escríbeme por WhatsApp",
+  "web": "andresypsicologia.com",
+  "colorFondo": "#FFFFFF",
+  "colorPrincipal": "#4D76B4",
+  "colorAcento": "#FFE571"
+ },
+ "seo": {
+  "titulo": "Andrés Rojas · Psicólogo clínico F.P.V. 17.522 | Terapia online",
+  "descripcion": "Psicólogo clínico en Venezuela. Terapia online basada en evidencia para ansiedad, ánimo bajo, TOC, fobias y emociones intensas. Tests gratuitos y contacto directo por WhatsApp.",
+  "dominio": "https://andresypsicologia.com",
+  "dominioPorConfirmar": true,
+  "palabras": [
+   "psicólogo online Venezuela",
+   "terapia online",
+   "ansiedad",
+   "depresión",
+   "análisis de la conducta",
+   "ACT"
+  ]
+ },
+ "redes": {
+  "_ayuda": "Pulsa «Añadir» al final de la lista para sumar otra red: escribe su nombre y el enlace completo (https://…). El icono se elige solo (Instagram, TikTok, YouTube, Facebook; las demás llevan un globo). Apaga «activo» para ocultar una sin borrarla.",
+  "activo": true,
+  "titulo": "Sígueme en mis redes",
+  "texto": "Comparto carruseles sobre ansiedad, hábitos y análisis de la conducta.",
+  "lista": [
+   {
+    "nombre": "Instagram",
+    "url": "https://www.instagram.com/andresypsicologia/",
+    "activo": true
+   },
+   {
+    "nombre": "TikTok",
+    "url": "https://www.tiktok.com/@andresypsicologia",
+    "activo": true
+   },
+   {
+    "nombre": "YouTube",
+    "url": "https://www.youtube.com/@andresypsicologia",
+    "activo": true
+   },
+   {
+    "nombre": "Facebook",
+    "url": "https://www.facebook.com/profile.php?id=61582277861679",
+    "activo": true
+   }
+  ]
+ },
+ "flotante": {
+  "texto": "Contáctame",
+  "titulo": "Escríbeme por WhatsApp",
+  "mensaje": "¿Quieres consultar disponibilidad? Escríbeme y coordinamos tu primera cita."
+ }
+}
