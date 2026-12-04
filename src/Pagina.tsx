@@ -2,8 +2,7 @@ import React, { useEffect, useState } from 'react';
 import {
   AlertTriangle, PhoneCall, X, CheckCircle2, Calendar, ArrowRight, MessageCircle, Menu, Shield, Scale, HeartHandshake,
   MapPin, Phone, LifeBuoy, Mail, Star, Download, ChevronDown, Clock, ClipboardList, Cloud, Wind, Zap, Feather, Compass, User,
-  Quote, Target, Instagram, Youtube, Facebook, Globe, Video, Sparkles,
-} from 'lucide-react';
+  Quote, Target, Instagram, Youtube, Facebook, Globe, Video, Sparkles, Info } from 'lucide-react';
 import { BrandLogo } from './components/BrandLogo';
 import { WhatsAppFloatingButton } from './components/WhatsAppFloatingButton';
 import type { SiteBrandConfig } from './types';
@@ -127,12 +126,12 @@ export default function Pagina() {
                 {n.texto}
               </a>
             ))}
-            <a href="#ayuda" onClick={() => setMenuAbierto(false)} className="block px-4 py-3 text-xs font-semibold text-[#5F7389]">{c.pie.enlaceAyuda}</a>
+            <a href="#urgencias" onClick={() => setMenuAbierto(false)} className="block px-4 py-3 text-xs font-semibold text-[#5F7389]">{c.pie.enlaceAyuda}</a>
           </div>
         )}
       </header>
 
-      <main id="contenido" className="flex-1 space-y-24 pb-24">
+      <main id="contenido" className="flex-1 space-y-16 sm:space-y-24 pb-24">
         {/* ───────── PORTADA (V4) ───────── */}
         <section id="inicio" className="relative overflow-hidden pt-8 lg:pt-16 pb-12 bg-gradient-to-b from-white via-[#4D76B4]/5 to-white">
           <div className="absolute top-12 left-1/2 -translate-x-1/2 w-[700px] h-[700px] bg-gradient-to-tr from-[#6BD4FF]/10 via-[#FFE571]/15 to-[#4D76B4]/10 rounded-full blur-3xl pointer-events-none -z-10" />
@@ -140,9 +139,7 @@ export default function Pagina() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
                 <div className="animate-in fade-in slide-in-from-bottom-2 duration-500 inline-flex flex-wrap justify-center items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#4D76B4]/30 shadow-xs">
-                  <span className="flex h-2 w-2 rounded-full bg-[#4D76B4] animate-pulse" />
                   <span className="text-xs font-bold text-[#4D76B4] uppercase tracking-wider">{c.portada.pildora}</span>
-                  <span className="text-[#5F7389]">•</span>
                   <span className="text-xs font-bold text-[#2A2A2A] bg-[#FFE571] px-2.5 py-0.5 rounded-full">{c.portada.pildoraDestacada}</span>
                 </div>
                 <h1 className="animate-in fade-in slide-in-from-bottom-4 duration-500 font-black text-[#2A2A2A] tracking-tight leading-[1.15] text-4xl sm:text-5xl lg:text-6xl" style={{ animationDelay: '80ms' }}>
@@ -154,7 +151,7 @@ export default function Pagina() {
                     </svg>
                   </span>
                 </h1>
-                <p className="animate-in fade-in slide-in-from-bottom-4 duration-500 text-[#2A2A2A]/80 leading-relaxed font-normal text-base sm:text-lg" style={{ animationDelay: '160ms' }}>{c.portada.texto}</p>
+                <p className="animate-in fade-in slide-in-from-bottom-4 duration-500 text-[#2A2A2A]/80 leading-relaxed font-normal text-base sm:text-lg text-left sm:text-center lg:text-left" style={{ animationDelay: '160ms' }}>{c.portada.texto}</p>
                 <div className="animate-in fade-in slide-in-from-bottom-4 duration-500 pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4" style={{ animationDelay: '240ms' }}>
                   <button onClick={() => abrirContacto()} className={btnAmarillo}>
                     <MessageCircle className="w-4 h-4 text-[#2A2A2A]" /><span>{c.portada.botonPrincipal}</span>
@@ -163,9 +160,9 @@ export default function Pagina() {
                     <ClipboardList className="w-4 h-4" /><span>{c.tests.titulo}</span>
                   </a>
                 </div>
-                <div className="pt-4 grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs text-[#2A2A2A]/85">
+                <div className="pt-4 flex flex-col items-start gap-2.5 w-fit mx-auto lg:mx-0 sm:w-full sm:grid sm:grid-cols-3 sm:gap-3 text-sm text-[#2A2A2A]/85">
                   {c.portada.ventajas.map((v, i) => (
-                    <Revelar key={v} retraso={300 + i * 80} className="flex items-center gap-2 justify-center lg:justify-start">
+                    <Revelar key={v} retraso={300 + i * 80} className="flex items-center gap-2 justify-start sm:justify-center lg:justify-start">
                       <CheckCircle2 className="w-4 h-4 text-[#4D76B4] flex-shrink-0" /><span>{v}</span>
                     </Revelar>
                   ))}
@@ -179,12 +176,12 @@ export default function Pagina() {
                   <div className="absolute -bottom-8 -left-8 w-32 h-32 rounded-full border-4 border-[#FFE571]/30 pointer-events-none" />
                   <div className="relative mx-auto w-40 h-40 sm:w-48 sm:h-48 rounded-3xl overflow-hidden shadow-lg border-4 border-white ring-2 ring-[#4D76B4]/20">
                     <img src={pro.foto} alt={pro.fotoAlt} width={192} height={192} className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500" />
-                    <div className="absolute bottom-2 right-2 px-2.5 py-0.5 rounded-full bg-[#FFE571] text-[#2A2A2A] text-[10px] font-black uppercase tracking-wider shadow-xs">{pro.fpv}</div>
+                    <div className="absolute bottom-2 right-2 px-2.5 py-0.5 rounded-full bg-[#FFE571] text-[#2A2A2A] text-xs font-black uppercase tracking-wider shadow-xs">{pro.fpv}</div>
                   </div>
                   <div className="p-4 rounded-2xl bg-[#91A7BB]/10 border border-[#91A7BB]/20 text-left space-y-2">
                     <div className="flex items-center justify-between text-xs font-bold text-[#4D76B4]">
                       <span>{pro.nombre.toUpperCase()}</span>
-                      <span className="text-[11px] font-bold text-[#4D76B4] bg-white px-2 py-0.5 rounded-md border border-[#4D76B4]/20">{pro.titulo}</span>
+                      <span className="text-xs font-bold text-[#4D76B4] bg-white px-2 py-0.5 rounded-md border border-[#4D76B4]/20">{pro.titulo}</span>
                     </div>
                     <p className="text-xs text-[#2A2A2A]/85 leading-relaxed font-normal">{pro.modalidad}</p>
                   </div>
@@ -192,7 +189,7 @@ export default function Pagina() {
                     {c.portada.datos.map((d) => (
                       <div key={d.valor} className="p-2 rounded-xl bg-gray-50">
                         <span className="block text-lg font-black text-[#4D76B4]">{d.valor}</span>
-                        <span className="text-[10px] text-[#5F7389] font-semibold">{d.texto}</span>
+                        <span className="text-xs text-[#5F7389] font-semibold">{d.texto}</span>
                       </div>
                     ))}
                   </div>
@@ -229,11 +226,11 @@ export default function Pagina() {
                   <Revelar key={x.id} retraso={(i % 4) * 80} as="a" href={`#/test/${x.id}`} className="ar-card p-5 flex flex-col gap-3 group hover:-translate-y-1">
                     <div className="flex items-center justify-between">
                       <span className={`w-11 h-11 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform ${TONOS[i % 3]}`}><Icono className="w-5 h-5" /></span>
-                      <span className="px-2 py-0.5 rounded-full bg-[#FFE571] text-[#2A2A2A] text-[10px] font-black">{x.minutos} min</span>
+                      <span className="px-2 py-0.5 rounded-full bg-[#FFE571] text-[#2A2A2A] text-xs font-black">{x.minutos} min</span>
                     </div>
                     <div>
-                      <p className="text-[11px] font-bold uppercase tracking-wider text-[#5F7389]">{x.area}</p>
-                      <h3 className="text-base font-bold text-[#2A2A2A] leading-snug">{x.siglas}</h3>
+                      <p className="text-xs font-bold uppercase tracking-wider text-[#5F7389]">{x.siglas}</p>
+                      <h3 className="text-base font-bold text-[#2A2A2A] leading-snug">{x.titulo}</h3>
                     </div>
                     <p className="text-xs text-[#2A2A2A]/75 leading-relaxed flex-1">{x.descripcion}</p>
                     <span className="inline-flex items-center gap-1 text-xs font-bold text-[#4D76B4]">{c.tests.boton} <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" /></span>
@@ -246,7 +243,7 @@ export default function Pagina() {
                 <div className="absolute -top-8 -right-8 w-28 h-28 rounded-full border-8 border-[#FFE571]/30 pointer-events-none" />
                 <span className="w-14 h-14 rounded-2xl bg-[#4D76B4] text-white font-black text-sm flex items-center justify-center flex-shrink-0 shadow-md group-hover:rotate-3 transition-transform">ABC</span>
                 <div className="flex-1 text-center sm:text-left space-y-1">
-                  <p className="text-[11px] font-bold uppercase tracking-wider text-[#5F7389]">{c.registro.pildora}</p>
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#5F7389]">{c.registro.pildora}</p>
                   <h3 className="text-lg font-black text-[#2A2A2A]">{c.registro.titulo}</h3>
                   <p className="text-sm text-[#2A2A2A]/75">{c.registro.subtitulo}</p>
                 </div>
@@ -309,12 +306,12 @@ export default function Pagina() {
           <Revelar className="bg-gradient-to-br from-[#4D76B4]/5 via-white to-[#6BD4FF]/10 rounded-3xl border-2 border-[#4D76B4]/30 p-6 sm:p-10 shadow-lg">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-[#91A7BB]/20">
               <div>
-                <span className="text-[10px] font-black uppercase tracking-widest text-[#4D76B4] bg-[#4D76B4]/10 px-2.5 py-1 rounded-md">{c.tarifas.etiquetaBloque}</span>
+                <span className="text-xs font-black uppercase tracking-widest text-[#4D76B4] bg-[#4D76B4]/10 px-2.5 py-1 rounded-md">{c.tarifas.etiquetaBloque}</span>
                 <h3 className="text-2xl font-black text-[#2A2A2A] mt-1.5">{c.tarifas.tituloBloque}</h3>
               </div>
               {c.tarifas.porConfirmar && (
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white border border-[#91A7BB]/30 text-xs text-[#2A2A2A] font-semibold">
-                  <Clock className="w-4 h-4 text-[#4D76B4]" /><span>{c.tarifas.avisoPorConfirmar}</span>
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white border border-[#91A7BB]/30 text-sm text-[#2A2A2A] font-semibold">
+                  <Clock className="w-4 h-4 text-[#4D76B4] flex-shrink-0" /><span>{c.tarifas.avisoPorConfirmar}</span>
                 </div>
               )}
             </div>
@@ -323,7 +320,7 @@ export default function Pagina() {
                 <div className="sm:col-span-2 bg-white rounded-2xl p-6 border-2 border-[#4D76B4] shadow-md hover:shadow-lg transition-shadow">
                   <div className="flex items-center justify-between text-xs font-bold text-[#4D76B4] uppercase tracking-wider">
                     <span>{principal.nombre}</span>
-                    <span className="px-2.5 py-0.5 rounded-full bg-[#FFE571] text-[#2A2A2A] text-[10px] font-black">{c.tarifas.etiquetaPrincipal}</span>
+                    <span className="px-2.5 py-0.5 rounded-full bg-[#FFE571] text-[#2A2A2A] text-xs font-black">{c.tarifas.etiquetaPrincipal}</span>
                   </div>
                   <div className="mt-3 flex items-baseline gap-2 flex-wrap">
                     <span className="text-5xl font-black text-[#4D76B4] tabular-nums">${principal.precio}</span>
@@ -346,7 +343,7 @@ export default function Pagina() {
                       <span className="text-4xl font-black text-[#2A2A2A] tabular-nums">${x.precio}</span>
                       <span className="text-xs font-semibold text-[#5F7389]">{c.tarifas.moneda}</span>
                     </div>
-                    <p className="text-[11px] text-[#2A2A2A]/70 mt-2 leading-relaxed">{x.detalle}</p>
+                    <p className="text-sm text-[#2A2A2A]/70 mt-2 leading-relaxed">{x.detalle}</p>
                   </div>
                 );
               })}
@@ -386,7 +383,7 @@ export default function Pagina() {
               <h2 className="text-3xl sm:text-4xl font-bold text-[#2A2A2A]">{c.sobreMi.titulo}</h2>
               {c.sobreMi.parrafos.map((p) => <p key={p} className="text-sm sm:text-base text-[#2A2A2A]/80 leading-relaxed">{p}</p>)}
               <div className="flex flex-wrap gap-2 pt-1">
-                {c.sobreMi.etiquetas.map((x) => <span key={x} className="px-2.5 py-0.5 rounded-full bg-[#4D76B4]/10 text-[#3D629A] text-[11px] font-bold">{x}</span>)}
+                {c.sobreMi.etiquetas.map((x) => <span key={x} className="px-2.5 py-0.5 rounded-full bg-[#4D76B4]/10 text-[#3D629A] text-xs font-bold">{x}</span>)}
               </div>
             </div>
           </Revelar>
@@ -438,11 +435,11 @@ export default function Pagina() {
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {c.limites.lista.map((x) => (
                   <li key={x} className="flex items-start gap-2.5 p-3 rounded-2xl bg-[#91A7BB]/10 text-sm text-[#2A2A2A]/85">
-                    <CheckCircle2 className="w-4 h-4 text-[#4D76B4] flex-shrink-0 mt-0.5" />{x}
+                    <Info className="w-4 h-4 text-[#5F7389] flex-shrink-0 mt-0.5" aria-hidden="true" />{x}
                   </li>
                 ))}
               </ul>
-              <p className="text-sm text-[#2A2A2A]/80">{c.limites.cierre} <a href="#ayuda" className="font-bold text-[#4D76B4] underline">{c.pie.enlaceAyuda}</a>.</p>
+              <p className="text-sm text-[#2A2A2A]/80">{c.limites.cierre} <a href="#urgencias" className="font-bold text-[#4D76B4] underline">{c.pie.enlaceAyuda}</a>.</p>
             </Revelar>
           </section>
         )}
@@ -456,9 +453,9 @@ export default function Pagina() {
                 <h2 className="text-xl font-black text-[#2A2A2A]">{c.redes.titulo}</h2>
                 <p className="text-sm text-[#2A2A2A]/75">{c.redes.texto}</p>
               </div>
-              <div className="flex flex-wrap justify-center gap-2">
+              <div className="grid grid-cols-2 gap-2 w-full sm:w-auto sm:min-w-[22rem]">
                 {redes.map((r) => (
-                  <a key={r.url} href={r.url} target="_blank" rel="noopener noreferrer" className="group px-4 py-2.5 rounded-xl bg-[#4D76B4] text-white font-bold text-sm inline-flex items-center gap-2 hover:bg-[#3d629a] hover:-translate-y-0.5 transition-all">
+                  <a key={r.url} href={r.url} target="_blank" rel="noopener noreferrer" className="group px-4 py-2.5 rounded-xl bg-[#4D76B4] text-white font-bold text-sm inline-flex items-center justify-center gap-2 hover:bg-[#3d629a] hover:-translate-y-0.5 transition-all">
                     <IconoRed url={r.url} className="w-4 h-4" />{r.nombre}<ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
                   </a>
                 ))}
@@ -473,7 +470,7 @@ export default function Pagina() {
             <div className="absolute -top-16 -right-16 w-64 h-64 rounded-full border-[10px] border-[#6BD4FF]/25 pointer-events-none ar-girar-lento" />
             <div className="absolute -bottom-12 -left-12 w-44 h-44 rounded-full border-8 border-[#FFE571]/30 pointer-events-none" />
             <h2 className="relative text-3xl sm:text-4xl font-black">{c.cierre.titulo}</h2>
-            <p className="relative max-w-xl mx-auto text-sm sm:text-base text-white/85">{c.contacto.horario} {c.contacto.tiempoRespuesta}</p>
+            <p className="relative max-w-xl mx-auto text-sm sm:text-base text-white">{c.contacto.horario} {c.contacto.tiempoRespuesta}</p>
             <div className="relative flex justify-center">
               <button onClick={() => abrirContacto()} className={btnAmarillo}><MessageCircle className="w-4 h-4 text-[#2A2A2A]" /><span>{c.botones.whatsapp}</span></button>
             </div>
@@ -484,7 +481,7 @@ export default function Pagina() {
         </section>
 
         {/* ───────── AYUDA URGENTE (discreta, al final) ───────── */}
-        <section id="ayuda" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="urgencias" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Revelar className="rounded-3xl border border-[#91A7BB]/30 bg-[#91A7BB]/5 p-6 sm:p-8 space-y-4">
             <div className="flex items-start gap-3">
               <span className="w-10 h-10 rounded-2xl bg-white border border-[#91A7BB]/30 text-[#4D76B4] flex items-center justify-center flex-shrink-0"><LifeBuoy className="w-5 h-5" /></span>
@@ -498,7 +495,7 @@ export default function Pagina() {
                 <a key={l.telefono} href={`tel:${l.telefono.replace(/[^0-9+]/g, '')}`} className="p-4 rounded-2xl bg-white border border-[#91A7BB]/30 hover:border-[#4D76B4] transition-colors space-y-0.5 block">
                   <span className="flex items-center gap-1.5 font-black text-[#2A2A2A] tabular-nums"><Phone className="w-4 h-4 text-[#4D76B4]" />{l.telefono}</span>
                   <span className="block text-xs text-[#2A2A2A]/80">{l.nombre}</span>
-                  <span className="block text-[11px] text-[#5F7389]">{l.horario}</span>
+                  <span className="block text-sm text-[#5F7389]">{l.horario}</span>
                 </a>
               ))}
             </div>
@@ -528,7 +525,7 @@ export default function Pagina() {
               <ul className="space-y-2 text-sm">
                 {NAV.map((n) => <li key={n.id}><a href={`#${n.id}`} className="inline-block py-1 text-[#2A2A2A]/80 hover:text-[#4D76B4] transition-colors">{n.texto}</a></li>)}
                 <li><a href="#/privacidad" className="inline-block py-1 text-[#2A2A2A]/80 hover:text-[#4D76B4] transition-colors">{c.pie.enlacePrivacidad}</a></li>
-                <li><a href="#ayuda" className="inline-block py-1 text-[#2A2A2A]/80 hover:text-[#4D76B4] transition-colors">{c.pie.enlaceAyuda}</a></li>
+                <li><a href="#urgencias" className="inline-block py-1 text-[#2A2A2A]/80 hover:text-[#4D76B4] transition-colors">{c.pie.enlaceAyuda}</a></li>
               </ul>
             </div>
             <div className="lg:col-span-2 space-y-3">
@@ -548,7 +545,7 @@ export default function Pagina() {
                 {/@/.test(c.contacto.correo) && (
                   <a href={`mailto:${c.contacto.correo}`} className="flex items-center gap-2 py-1 hover:text-[#4D76B4]"><Mail className="w-4 h-4 text-[#5F7389] flex-shrink-0" /><span>{c.contacto.correo}</span></a>
                 )}
-                <a href="#ayuda" className="p-2.5 rounded-xl bg-[#91A7BB]/10 border border-[#91A7BB]/25 text-[11px] text-[#2A2A2A]/80 leading-snug flex items-start gap-1.5 mt-2 hover:border-[#4D76B4]">
+                <a href="#urgencias" className="p-2.5 rounded-xl bg-[#91A7BB]/10 border border-[#91A7BB]/25 text-xs text-[#2A2A2A]/80 leading-snug flex items-start gap-1.5 mt-2 hover:border-[#4D76B4]">
                   <LifeBuoy className="w-3.5 h-3.5 text-[#4D76B4] flex-shrink-0 mt-0.5" /><span><strong>{c.pie.avisoTitulo}:</strong> {c.pie.aviso}</span>
                 </a>
                 {instalar && (

@@ -32,7 +32,9 @@ export default function TestPagina({ test }: { test: Test }) {
   const responder = (v: number) => {
     if (fase === 2) setR2((x) => x.map((y, i) => (i === idx ? v : y)));
     else setR((x) => x.map((y, i) => (i === idx ? v : y)));
-    setTimeout(() => setPaso((p) => p + 1), 220);
+    // Avanza solo desde ESTA pregunta: un doble toque no puede saltarse la siguiente (p. ej. el ítem 9 del PHQ-9).
+    const desde = paso;
+    setTimeout(() => setPaso((p) => (p === desde ? p + 1 : p)), 220);
   };
 
   const res = useMemo(() => (terminado ? calcular(test as any, r, r2) : null), [terminado, test, r, r2]);
@@ -66,7 +68,8 @@ export default function TestPagina({ test }: { test: Test }) {
         {paso === -1 && (
           <div className="relative space-y-5 animate-in fade-in duration-300">
             <div className={pildora}>{test.area}</div>
-            <h1 className="text-3xl sm:text-4xl font-black text-[#2A2A2A]">{test.nombre}</h1>
+            <h1 className="text-3xl sm:text-4xl font-black text-[#2A2A2A]">{test.titulo}</h1>
+            <p className="text-sm font-semibold text-[#5F7389] -mt-2">{test.nombre}</p>
             <p className="text-base text-[#2A2A2A]/80 leading-relaxed">{test.descripcion}</p>
             <div className="flex flex-wrap gap-2 text-xs font-semibold">
               <span className="px-2.5 py-1 rounded-full bg-[#FFE571] text-[#2A2A2A]">{test.minutos} min</span>
@@ -153,7 +156,7 @@ export default function TestPagina({ test }: { test: Test }) {
                 <ArrowLeft className="w-4 h-4" /> Anterior
               </button>
               {actual != null && (
-                <button onClick={() => setPaso((p) => p + 1)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#4D76B4] py-2">
+                <button onClick={() => setPaso((p) => (p === paso ? p + 1 : p))} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#4D76B4] py-2">
                   Siguiente <ArrowRight className="w-4 h-4" />
                 </button>
               )}
@@ -278,7 +281,7 @@ export default function TestPagina({ test }: { test: Test }) {
               <a href="#tests" className={btnBlanco}>Ver otros tests</a>
             </div>
             <p className="text-xs text-[#2A2A2A]/80 font-semibold">{c.tests.notaAnalisisFuncional}</p>
-            <p className="text-[11px] text-[#5F7389] leading-relaxed">{t.avisoGeneral} Fuente: {test.fuente}</p>
+            <p className="text-xs text-[#5F7389] leading-relaxed">{t.avisoGeneral} Fuente: {test.fuente}</p>
           </div>
         )}
       </div>

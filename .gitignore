@@ -1,4 +1,4 @@
-node_modules/
+node_modules
 build/
 dist/
 coverage/
@@ -13,3 +13,4 @@ no-publicar/
 graphify-out/
 .aistudio/
 AUDITORIA-V7.md
+AUDITORIA.md

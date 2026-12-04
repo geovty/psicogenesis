@@ -54,15 +54,18 @@ export function ContactoProvider({ children }: { children: React.ReactNode }) {
   const [horario, setHorario] = useState('');
   const [modalidad, setModalidad] = useState('');
   const pref = c.contacto.preferencias;
+  const cerrarRef = useRef<HTMLButtonElement>(null);
 
   const abrir = (p: Peticion = {}) => { setHorario(''); setModalidad(''); setPeticion(p); };
   const cerrar = () => setPeticion(null);
 
   useEffect(() => {
     if (!peticion) return;
+    const origen = document.activeElement as HTMLElement | null;
+    cerrarRef.current?.focus();
     const esc = (e: KeyboardEvent) => e.key === 'Escape' && cerrar();
     window.addEventListener('keydown', esc);
-    return () => window.removeEventListener('keydown', esc);
+    return () => { window.removeEventListener('keydown', esc); origen?.focus(); };
   }, [peticion]);
 
   const extra = [
@@ -72,7 +75,8 @@ export function ContactoProvider({ children }: { children: React.ReactNode }) {
     modalidad && modalidad !== pref.modalidades[pref.modalidades.length - 1] ? ` Modalidad: ${modalidad.toLowerCase()}.` : '',
   ].join('');
 
-  const Chips = ({ opciones, valor, set, etiqueta }: { opciones: string[]; valor: string; set: (v: string) => void; etiqueta: string }) => (
+  // Función, no componente: si fuera <Chips/> se volvería a montar en cada clic y el foco del teclado se perdería.
+  const chips = (opciones: string[], valor: string, set: (v: string) => void, etiqueta: string) => (
     <fieldset className="space-y-2">
       <legend className="text-xs font-bold uppercase tracking-wider text-[#4D76B4]">{etiqueta}</legend>
       <div className="flex flex-wrap gap-2">
@@ -106,7 +110,7 @@ export function ContactoProvider({ children }: { children: React.ReactNode }) {
             className="w-full sm:max-w-md bg-white rounded-t-3xl sm:rounded-3xl border border-[#91A7BB]/30 shadow-2xl p-6 sm:p-8 space-y-5 relative overflow-hidden animate-in slide-in-from-bottom-4 duration-300"
           >
             <div className="absolute -top-10 -right-10 w-36 h-36 rounded-full border-8 border-[#6BD4FF]/15 pointer-events-none" />
-            <button onClick={cerrar} className="absolute top-4 right-4 p-2 rounded-xl text-[#5F7389] hover:bg-gray-100" aria-label="Cerrar">
+            <button ref={cerrarRef} onClick={cerrar} className="absolute top-4 right-4 p-2 rounded-xl text-[#5F7389] hover:bg-gray-100" aria-label="Cerrar">
               <X className="w-5 h-5" />
             </button>
             <div className="space-y-1 pr-8">
@@ -118,13 +122,13 @@ export function ContactoProvider({ children }: { children: React.ReactNode }) {
                 <span className="font-bold text-[#4D76B4]">Motivo:</span> {peticion.motivo}
               </div>
             )}
-            <Chips opciones={pref.horarios} valor={horario} set={setHorario} etiqueta={pref.horarioPregunta} />
-            <Chips opciones={pref.modalidades} valor={modalidad} set={setModalidad} etiqueta={pref.modalidadPregunta} />
+            {chips(pref.horarios, horario, setHorario, pref.horarioPregunta)}
+            {chips(pref.modalidades, modalidad, setModalidad, pref.modalidadPregunta)}
             <a href={enlaceWhatsApp(c, extra)} target="_blank" rel="noopener noreferrer" onClick={cerrar} className={`${btnAmarillo} sm:w-full`}>
               <MessageCircle className="w-4 h-4" />
               <span>{pref.boton}</span>
             </a>
-            <p className="text-[11px] text-[#5F7389] text-center">{c.contacto.avisoPrivacidad}</p>
+            <p className="text-xs text-[#5F7389] text-center">{c.contacto.avisoPrivacidad}</p>
           </div>
         </div>
       )}

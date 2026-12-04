@@ -260,7 +260,7 @@ export default function Panel() {
                     </span>
                   </summary>
                   <div className="px-5 pb-5 grid gap-3">
-                    {(['nombre', 'area', 'descripcion', 'minutos'] as const).map((k) => (
+                    {(['titulo', 'nombre', 'area', 'descripcion', 'minutos'] as const).map((k) => (
                       <label key={k} className="grid gap-1">
                         <span className="text-[11px] font-bold uppercase tracking-wider text-[#4D76B4]">{humanizar(k)}</span>
                         <Editor valor={test[k]} clave={k} cambiar={(v) => set({ [k]: v } as any)} />

@@ -15,7 +15,7 @@ test('PHQ-9: suma, corte y alerta del ítem 9', () => {
   const r = [1, 2, 1, 1, 0, 1, 2, 0, 1];
   const res = calcular(t, r);
   assert.equal(res.total, 9);
-  assert.equal(corteDe(t.cortes, res.total)!.etiqueta, 'Leve');
+  assert.equal(corteDe<any>(t.cortes, res.total)!.etiqueta, 'Leve');
   assert.equal(hayAlerta(t.alertaItems, r), true);
   assert.equal(hayAlerta(t.alertaItems, [1, 2, 1, 1, 0, 1, 2, 0, 0]), false);
   assert.equal(calcular(t, Array(9).fill(3)).total, 27);
@@ -24,16 +24,16 @@ test('PHQ-9: suma, corte y alerta del ítem 9', () => {
 test('DASS-21: la subescala se multiplica por 2', () => {
   const t = T('dass-ansiedad');
   assert.equal(calcular(t, [1, 1, 1, 1, 1, 1, 1]).total, 14);
-  assert.equal(corteDe(t.cortes, 14)!.etiqueta, 'Moderada');
+  assert.equal(corteDe<any>(t.cortes, 14)!.etiqueta, 'Moderada');
   assert.equal(calcular(t, Array(7).fill(3)).total, t.maximo);
 });
 
 test('ASRS v1.1: corte 12 de 24 (Ramos-Quiroga 2009)', () => {
   const t = T('asrs');
   assert.equal(calcular(t, [3, 2, 4, 1, 2, 1]).total, 13);
-  assert.equal(corteDe(t.cortes, 11)!.nivel, 0);
-  assert.equal(corteDe(t.cortes, 12)!.etiqueta, 'Algunos indicios');
-  assert.equal(corteDe(t.cortes, 14)!.etiqueta, 'Indicios compatibles con TDAH');
+  assert.equal(corteDe<any>(t.cortes, 11)!.nivel, 0);
+  assert.equal(corteDe<any>(t.cortes, 12)!.etiqueta, 'Algunos indicios');
+  assert.equal(corteDe<any>(t.cortes, 14)!.etiqueta, 'Indicios compatibles con TDAH');
   assert.equal(calcular(t, Array(6).fill(4)).total, 24);
 });
 

@@ -99,6 +99,8 @@ summary::-webkit-details-marker { display: none; }
 
 .revelar { opacity: 0; transform: translateY(28px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
 .revelar-visible { opacity: 1; transform: none; }
+/* V8: en pantallas táctiles nada empieza invisible (el desplazamiento rápido dejaba huecos en blanco). */
+@media (max-width: 1023px), (hover: none) { .revelar { opacity: 1; transform: translateY(14px); transition-duration: .45s; } .revelar-visible { transform: none; } }
 
 @keyframes ar-flotar { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
 .ar-flotar { animation: ar-flotar 6s ease-in-out infinite; }
@@ -106,7 +108,7 @@ summary::-webkit-details-marker { display: none; }
 .ar-girar-lento { animation: ar-girar 40s linear infinite; }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-in, .ar-flotar, .ar-girar-lento { animation-duration: 1ms !important; animation-iteration-count: 1 !important; }
+  .animate-in, .ar-flotar, .ar-girar-lento, .animate-ping, .animate-pulse { animation-duration: 1ms !important; animation-iteration-count: 1 !important; }
   .revelar { transition-duration: 1ms; transform: none; }
 }
 @keyframes ar-subrayar { from { transform: scaleX(0); } to { transform: scaleX(1); } }

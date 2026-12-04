@@ -26,7 +26,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
   // Dimension definitions
   const dimensions = {
     sm: { icon: 34, textTitle: 'text-base', textSub: 'text-[9px]', textFpv: 'text-[9px]' },
-    md: { icon: 44, textTitle: 'text-xl', textSub: 'text-[11px]', textFpv: 'text-[10px]' },
+    md: { icon: 44, textTitle: 'text-xl', textSub: 'text-xs', textFpv: 'text-xs' },
     lg: { icon: 60, textTitle: 'text-2xl', textSub: 'text-xs', textFpv: 'text-xs' },
     xl: { icon: 88, textTitle: 'text-3xl', textSub: 'text-sm', textFpv: 'text-sm' }
   }[size];

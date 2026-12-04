@@ -42,10 +42,10 @@
   "_ayudaCorreo": "Si escribes un correo aquí, aparece como alternativa a WhatsApp. Déjalo vacío para no mostrarlo."
  },
  "portada": {
-  "texto": "Te ayudo a entender qué mantiene lo que te pasa y a cambiarlo con técnicas que han demostrado funcionar: análisis de la conducta, ACT, DBT y activación conductual.",
+  "texto": "Te ayudo a entender qué mantiene lo que te pasa y a cambiarlo con técnicas con respaldo en la investigación: análisis de la conducta, ACT, DBT y activación conductual.",
   "botonPrincipal": "Escribir por WhatsApp",
   "botonSecundario": "Ver tarifas",
-  "pildora": "Psicología clínica basada en evidencia",
+  "pildora": "Terapia online · Hispano",
   "pildoraDestacada": "Análisis de la Conducta",
   "titularInicio": "Terapia psicológica basada en evidencia,",
   "titularDestacado": "sin rodeos.",
@@ -56,7 +56,7 @@
   ],
   "datos": [
    {
-    "valor": "FPV",
+    "valor": "F.P.V.",
     "texto": "Colegiado"
    },
    {
@@ -65,7 +65,7 @@
    },
    {
     "valor": "Online",
-    "texto": "Hispanohablantes"
+    "texto": "Hispano"
    }
   ]
  },
@@ -124,10 +124,10 @@
     "precio": 46
    }
   ],
-  "pildora": "Tarifas claras, sin letra pequeña",
+  "pildora": "Tarifas claras",
   "etiquetaBloque": "Consulta individual",
   "tituloBloque": "Servicios disponibles",
-  "avisoPorConfirmar": "Precios orientativos: se confirman por WhatsApp",
+  "avisoPorConfirmar": "Te confirmo el precio final por WhatsApp antes de agendar. Sin cargos ocultos.",
   "etiquetaPrincipal": "Primer paso",
   "textoPrincipal": "Entendemos qué te pasa, cuándo aparece y qué lo mantiene, y acordamos objetivos concretos.",
   "ventajasPrincipal": [
@@ -206,7 +206,7 @@
  },
  "crisis": {
   "titulo": "¿Necesitas ayuda urgente?",
-  "texto": "Si estás en peligro o piensas en hacerte daño, no esperes a una cita: llama ahora a una de estas líneas. Son gratuitas.",
+  "texto": "Si estás en peligro o piensas en hacerte daño, no esperes a una cita: llama ahora a una de estas líneas. Confirma el horario de cada una.",
   "aviso": "¿Estás en peligro o piensas en hacerte daño?",
   "boton": "Ver líneas de ayuda",
   "verificado": "Números comprobados el 02/12/2026 en findahelpline.com. Revísalos cada mes.",
