@@ -127,7 +127,7 @@ export default function Pagina() {
                 {n.texto}
               </a>
             ))}
-            <a href="#ayuda" onClick={() => setMenuAbierto(false)} className="block px-4 py-3 text-xs font-semibold text-[#5F7389]">{c.pie.enlaceAyuda}</a>
+            <a href="#urgencias" onClick={() => setMenuAbierto(false)} className="block px-4 py-3 text-xs font-semibold text-[#5F7389]">{c.pie.enlaceAyuda}</a>
           </div>
         )}
       </header>
@@ -442,7 +442,7 @@ export default function Pagina() {
                   </li>
                 ))}
               </ul>
-              <p className="text-sm text-[#2A2A2A]/80">{c.limites.cierre} <a href="#ayuda" className="font-bold text-[#4D76B4] underline">{c.pie.enlaceAyuda}</a>.</p>
+              <p className="text-sm text-[#2A2A2A]/80">{c.limites.cierre} <a href="#urgencias" className="font-bold text-[#4D76B4] underline">{c.pie.enlaceAyuda}</a>.</p>
             </Revelar>
           </section>
         )}
@@ -473,7 +473,7 @@ export default function Pagina() {
             <div className="absolute -top-16 -right-16 w-64 h-64 rounded-full border-[10px] border-[#6BD4FF]/25 pointer-events-none ar-girar-lento" />
             <div className="absolute -bottom-12 -left-12 w-44 h-44 rounded-full border-8 border-[#FFE571]/30 pointer-events-none" />
             <h2 className="relative text-3xl sm:text-4xl font-black">{c.cierre.titulo}</h2>
-            <p className="relative max-w-xl mx-auto text-sm sm:text-base text-white/85">{c.contacto.horario} {c.contacto.tiempoRespuesta}</p>
+            <p className="relative max-w-xl mx-auto text-sm sm:text-base text-white">{c.contacto.horario} {c.contacto.tiempoRespuesta}</p>
             <div className="relative flex justify-center">
               <button onClick={() => abrirContacto()} className={btnAmarillo}><MessageCircle className="w-4 h-4 text-[#2A2A2A]" /><span>{c.botones.whatsapp}</span></button>
             </div>
@@ -484,7 +484,7 @@ export default function Pagina() {
         </section>
 
         {/* ───────── AYUDA URGENTE (discreta, al final) ───────── */}
-        <section id="ayuda" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="urgencias" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Revelar className="rounded-3xl border border-[#91A7BB]/30 bg-[#91A7BB]/5 p-6 sm:p-8 space-y-4">
             <div className="flex items-start gap-3">
               <span className="w-10 h-10 rounded-2xl bg-white border border-[#91A7BB]/30 text-[#4D76B4] flex items-center justify-center flex-shrink-0"><LifeBuoy className="w-5 h-5" /></span>
@@ -528,7 +528,7 @@ export default function Pagina() {
               <ul className="space-y-2 text-sm">
                 {NAV.map((n) => <li key={n.id}><a href={`#${n.id}`} className="inline-block py-1 text-[#2A2A2A]/80 hover:text-[#4D76B4] transition-colors">{n.texto}</a></li>)}
                 <li><a href="#/privacidad" className="inline-block py-1 text-[#2A2A2A]/80 hover:text-[#4D76B4] transition-colors">{c.pie.enlacePrivacidad}</a></li>
-                <li><a href="#ayuda" className="inline-block py-1 text-[#2A2A2A]/80 hover:text-[#4D76B4] transition-colors">{c.pie.enlaceAyuda}</a></li>
+                <li><a href="#urgencias" className="inline-block py-1 text-[#2A2A2A]/80 hover:text-[#4D76B4] transition-colors">{c.pie.enlaceAyuda}</a></li>
               </ul>
             </div>
             <div className="lg:col-span-2 space-y-3">
@@ -548,7 +548,7 @@ export default function Pagina() {
                 {/@/.test(c.contacto.correo) && (
                   <a href={`mailto:${c.contacto.correo}`} className="flex items-center gap-2 py-1 hover:text-[#4D76B4]"><Mail className="w-4 h-4 text-[#5F7389] flex-shrink-0" /><span>{c.contacto.correo}</span></a>
                 )}
-                <a href="#ayuda" className="p-2.5 rounded-xl bg-[#91A7BB]/10 border border-[#91A7BB]/25 text-[11px] text-[#2A2A2A]/80 leading-snug flex items-start gap-1.5 mt-2 hover:border-[#4D76B4]">
+                <a href="#urgencias" className="p-2.5 rounded-xl bg-[#91A7BB]/10 border border-[#91A7BB]/25 text-[11px] text-[#2A2A2A]/80 leading-snug flex items-start gap-1.5 mt-2 hover:border-[#4D76B4]">
                   <LifeBuoy className="w-3.5 h-3.5 text-[#4D76B4] flex-shrink-0 mt-0.5" /><span><strong>{c.pie.avisoTitulo}:</strong> {c.pie.aviso}</span>
                 </a>
                 {instalar && (

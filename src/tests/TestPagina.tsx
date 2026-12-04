@@ -32,7 +32,9 @@ export default function TestPagina({ test }: { test: Test }) {
   const responder = (v: number) => {
     if (fase === 2) setR2((x) => x.map((y, i) => (i === idx ? v : y)));
     else setR((x) => x.map((y, i) => (i === idx ? v : y)));
-    setTimeout(() => setPaso((p) => p + 1), 220);
+    // Avanza solo desde ESTA pregunta: un doble toque no puede saltarse la siguiente (p. ej. el ítem 9 del PHQ-9).
+    const desde = paso;
+    setTimeout(() => setPaso((p) => (p === desde ? p + 1 : p)), 220);
   };
 
   const res = useMemo(() => (terminado ? calcular(test as any, r, r2) : null), [terminado, test, r, r2]);
@@ -153,7 +155,7 @@ export default function TestPagina({ test }: { test: Test }) {
                 <ArrowLeft className="w-4 h-4" /> Anterior
               </button>
               {actual != null && (
-                <button onClick={() => setPaso((p) => p + 1)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#4D76B4] py-2">
+                <button onClick={() => setPaso((p) => (p === paso ? p + 1 : p))} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#4D76B4] py-2">
                   Siguiente <ArrowRight className="w-4 h-4" />
                 </button>
               )}
